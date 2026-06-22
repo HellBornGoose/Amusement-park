@@ -11,7 +11,7 @@ $(BIN): $(SRC)
 	$(CC) $(CFLAGS) $(SRC) -o $(BIN) $(LDFLAGS)
 
 clean:
-	rm -f $(BINARY)
+	rm -f $(BIN)
 
 run:
 	./proj2 2 10 4 10 10 10
